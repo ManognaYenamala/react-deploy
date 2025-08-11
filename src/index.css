@@ -1,0 +1,14 @@
+    /* src/index.css */
+    .perspective-1000 {
+  perspective: 1000px;
+}
+
+.rotate-3d {
+  transition: transform 1s ease-in-out;
+  transform-style: preserve-3d;
+  transform: rotateY(360deg);
+}
+
+    @tailwind base;
+    @tailwind components;
+    @tailwind utilities;
