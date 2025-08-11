@@ -12,10 +12,10 @@ const Left = () => {
         <div className='text-xl'>Go through my portfolio to know more about me....</div>
       </div>
       <div className='ml-3 text-2xl mt-5 flex gap-3 text-turq-300 '>
-        <a href='' className='transition-transform duration-300 ease-in-out hover:scale-110 hover:-translate-y-2'><IconBrandLinkedinFilled/></a>
-        <a className='transition-transform duration-300 ease-in-out hover:scale-110 hover:-translate-y-2'> <IconBrandGithubFilled/></a>
-        <a className='transition-transform duration-300 ease-in-out hover:scale-110 hover:-translate-y-2'><IconBrandLeetcode/></a>
-        <a className='transition-transform duration-300 ease-in-out hover:scale-110 hover:-translate-y-2'><IconCode/></a>
+        <a href='www.linkedin.com/in/manogna-yenamala-283655280' className='transition-transform duration-300 ease-in-out hover:scale-110 hover:-translate-y-2'><IconBrandLinkedinFilled/></a>
+        <a href='https://github.com/ManognaYenamala'  className='transition-transform duration-300 ease-in-out hover:scale-110 hover:-translate-y-2'> <IconBrandGithubFilled/></a>
+        <a href='https://leetcode.com/u/manogna_yenamala/' className='transition-transform duration-300 ease-in-out hover:scale-110 hover:-translate-y-2'><IconBrandLeetcode/></a>
+        <a href='https://www.geeksforgeeks.org/user/manogna_yenamala/' className='transition-transform duration-300 ease-in-out hover:scale-110 hover:-translate-y-2'><IconCode/></a>
       </div>
     </div>
   )
